@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32">
+  <meta name="description" content="Projeto educativo sobre ervas medicinais, cultivo e saberes tradicionais, por Pedro Henrique Guimarães.">
+  <title>Raízes & Saberes — Ervas medicinais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Raízes e Saberes, início"><span class="brand-mark">✳</span><span>raízes <i>&</i> saberes</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="#sobre">O projeto</a><a href="#colecao">Horta em fotos</a><a href="#pesquisa">Pesquisa</a><a href="#cuidados">Uso consciente</a></nav>
+    <a class="top-cta" href="#colecao">Conheça a horta <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> SABERES DA TERRA · PROJETO EDUCATIVO</p>
+        <h1>Uma horta de<br><em>conhecimento</em><br>e cuidado.</h1>
+        <p class="hero-text">Um olhar atento para as ervas, seus usos tradicionais e a relação de cada comunidade com a natureza.</p>
+        <a class="button" href="#colecao">Explore as plantas <span>↓</span></a>
+        <div class="hero-note"><span class="note-icon">✿</span><span>Observar, aprender e cultivar<br><b>com responsabilidade.</b></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"><img src="assets/planta-05.jpeg" alt="Planta de folhas verdes cultivada em vaso na horta do projeto"></div>
+        <div class="image-caption"><span>DIÁRIO DA HORTA</span><span>01 / 10</span></div>
+        <div class="round-stamp"><span>cultivo<br>com afeto</span><b>✳</b></div>
+        <div class="leaf-doodle">〰</div>
+      </div>
+      <div class="hero-bottom"><span>01 — CULTIVO</span><span>CONHECIMENTO QUE FLORESCE</span><span>ROLE PARA DESCOBRIR ↓</span></div>
+    </section>
+
+    <section class="intro section-pad" id="sobre">
+      <div class="section-kicker">01 <span>·</span> O PROJETO</div>
+      <div class="intro-content"><h2>Da horta para<br><em>a troca de saberes.</em></h2><div><p>Este espaço reúne registros de uma pequena coleção de plantas cultivadas e abre uma conversa sobre ervas medicinais, conhecimento popular e cuidado com a saúde.</p><p>Cada espécie precisa ser identificada corretamente antes de atribuir a ela qualquer uso. As fotos mostram o cultivo do projeto; os nomes populares e científicos devem ser confirmados com orientação especializada.</p><a class="text-link" href="#colecao">Ver registros da horta <span>↗</span></a></div></div>
+      <div class="stats"><div><strong>10</strong><span>registros fotográficos<br>da horta</span></div><div><strong>01</strong><span>convite à pesquisa<br>responsável</span></div><div><strong>∞</strong><span>saberes para<br>compartilhar</span></div></div>
+    </section>
+
+    <section class="collection section-pad" id="colecao">
+      <div class="collection-head"><div><div class="section-kicker light">02 <span>·</span> CADERNO DE CAMPO</div><h2>Um passeio<br>pela <em>horta.</em></h2></div><p>Registros fotográficos enviados para este projeto. A identificação botânica ainda precisa ser confirmada — por isso, cada imagem está numerada.</p></div>
+      <div class="plant-grid" id="plant-grid" aria-live="polite"></div>
+      <p class="collection-foot">As fotografias registram as plantas cultivadas. Aparência sozinha não confirma espécie nem segurança para consumo.</p>
+    </section>
+
+    <section class="search-section section-pad" id="pesquisa">
+      <div class="section-kicker">03 <span>·</span> FERRAMENTA DE PESQUISA</div>
+      <div class="search-layout"><div><h2>O que você<br><em>quer descobrir?</em></h2><p>Pesquise pelo nome de uma planta ou por um tema. A ferramenta consulta somente os registros deste projeto — ela não avalia sintomas nem recomenda tratamentos.</p></div>
+        <div class="search-box"><label for="plant-search">Pesquisar na horta</label><div class="input-wrap"><span>⌕</span><input id="plant-search" type="search" placeholder="Ex.: amostra 03, folhas, cultivo…" autocomplete="off"><button id="clear-search" aria-label="Limpar pesquisa">×</button></div><div class="search-hint">Experimente “amostra 01” ou “cultivo”.</div><div id="search-results" class="search-results" aria-live="polite"></div></div>
+      </div>
+      <aside class="notice"><span class="notice-icon">i</span><p><b>Sobre pesquisar sintomas:</b> nenhuma planta desta coleção foi confirmada como tratamento para doenças. O campo de busca serve para encontrar registros e informações do projeto, não para decidir o que tomar. Se você estiver se sentindo mal, converse com um responsável de confiança e um profissional de saúde.</p></aside>
+    </section>
+
+    <section class="care section-pad" id="cuidados"><div class="section-kicker light">04 <span>·</span> USO CONSCIENTE</div><div class="care-content"><h2>Natural também<br>pede <em>cuidado.</em></h2><div class="care-points"><article><span>01</span><div><h3>Identificação primeiro</h3><p>Plantas diferentes podem ter nomes populares parecidos. Não consuma uma planta sem identificação confiável.</p></div></article><article><span>02</span><div><h3>Informação não é prescrição</h3><p>Usos tradicionais não comprovam que uma planta trate ou cure uma doença. Plantas podem causar efeitos indesejados e interagir com medicamentos.</p></div></article><article><span>03</span><div><h3>Peça orientação</h3><p>Antes de usar qualquer planta para a saúde, procure um profissional. Crianças e adolescentes devem conversar também com um adulto responsável.</p></div></article></div></div><a class="source-link" href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/farmacopeia/formulario-fitoterapico" target="_blank" rel="noreferrer">Consulte o Formulário de Fitoterápicos da Anvisa <span>↗</span></a></section>
+
+    <section class="closing section-pad"><span class="closing-flower">✳</span><p>O conhecimento cresce<br>quando é <em>compartilhado.</em></p><a class="button button-light" href="#inicio">Voltar ao início ↑</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">✳</span><span>raízes <i>&</i> saberes</span></a><div class="credits"><p>Projeto desenvolvido por <b>Pedro Henrique Guimarães</b><br>Sob a orientação da tutora <b>Maria Isabela</b>.</p><p class="copyright">© 2026 Pedro Henrique Guimarães. Direitos reservados.</p></div><a class="back-top" href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+</body>
+</html>
